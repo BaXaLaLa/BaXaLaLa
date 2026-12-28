@@ -1,238 +1,90 @@
-
 <!DOCTYPE html>
 <html lang="cs">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#10172b">
-<title>BaX & LaLa Apps</title>
-
+<meta name="description" content="Programy zdarma a bez reklam od Created by BaX & LaLa.">
+<title>Created by BaX & LaLa</title>
 <style>
 *{box-sizing:border-box}
-
+:root{color-scheme:dark}
 body{
-margin:0;
-background:#0b1020;
-color:#fff;
-font-family:Arial,sans-serif
+  margin:0;background:#0b1020;color:#f5f7ff;
+  font-family:Arial,Helvetica,sans-serif;
+  background-image:radial-gradient(ellipse at 50% 0%,#263d65 0%,#0b1020 60%);
 }
-
 header{
-padding:25px 20px;
-background:linear-gradient(135deg,#18294c,#10172b);
-border-bottom:1px solid #34415d
+  padding:25px 20px;background:linear-gradient(135deg,#18294c,#10172b);
+  border-bottom:1px solid #34415d;text-align:center
 }
-
-.logo{
-font-size:27px;
-font-weight:bold;
-letter-spacing:1px
-}
-
-header p{
-color:#b6c5df;
-font-size:13px
-}
-
-.hero{
-text-align:center;
-padding:65px 20px 50px
-}
-
-.hero h1{
-font-size:36px;
-margin:0 0 15px
-}
-
-.hero h1 span{
-color:#82aaff
-}
-
-.hero p{
-color:#b6c3d8;
-line-height:1.6
-}
-
-.tag{
-display:inline-block;
-background:#20375f;
-color:#a9c8ff;
-padding:9px 16px;
-border-radius:30px;
-font-size:12px
-}
-
-main{
-max-width:850px;
-margin:auto;
-padding:15px 20px 60px
-}
-
-h2{
-font-size:22px;
-margin:25px 0
-}
-
-.card{
-background:linear-gradient(145deg,#1b2944,#111a2d);
-border:1px solid #354766;
-border-radius:18px;
-padding:22px;
-margin-bottom:17px;
-box-shadow:0 10px 30px #0005
-}
-
-.appicon{
-width:65px;
-height:65px;
-border-radius:16px;
-background:linear-gradient(135deg,#648fff,#3435a5);
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:28px;
-margin-bottom:15px
-}
-
-.card h3{
-margin:8px 0;
-font-size:20px
-}
-
-.card p{
-color:#b8c5d9;
-line-height:1.5;
-font-size:14px
-}
-
-.status{
-color:#85b5ff;
-font-size:12px
-}
-
-button,.download-button{
-border:0;
-border-radius:10px;
-padding:13px 20px;
-background:linear-gradient(135deg,#6598ff,#4164ce);
-color:white;
-font-weight:bold;
-font-size:14px;
-text-decoration:none;
-display:inline-block;
-cursor:pointer
-}
-
-button:disabled{
-background:#46536b;
-color:#c1cada
-}
-
-.download-button:hover{
-filter:brightness(1.15)
-}
-
-.version{
-color:#8598b8;
-font-size:12px;
-margin:10px 0 15px
-}
-
-footer{
-text-align:center;
-padding:30px 15px;
-color:#8593aa;
-border-top:1px solid #27344b;
-font-size:12px
-}
+.brand{font-size:clamp(23px,5vw,32px);font-weight:800;letter-spacing:.5px}
+.brand .b{color:#ff595e}.brand .a{color:#ffca3a}.brand .x{color:#8ac926}
+.brand .amp{color:#1982c4}
+.brand .l1{color:#ff595e}.brand .a2{color:#ffca3a}
+.brand .l2{color:#8ac926}.brand .a3{color:#1982c4}
+.header-sub{margin:10px 0 0;color:#b6c5df;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.hero{text-align:center;padding:62px 20px 35px}
+.tag{display:inline-block;background:#20375f;color:#a9c8ff;padding:9px 16px;border-radius:30px;font-size:12px}
+.hero h1{font-size:clamp(29px,6vw,43px);margin:20px 0 12px}
+.hero h1 span{color:#82aaff}
+.hero p{color:#b6c3d8;line-height:1.65;margin:0}
+main{max-width:900px;margin:auto;padding:15px 20px 60px}
+h2{font-size:23px;margin:25px 0}
+.card{background:linear-gradient(145deg,#1b2944,#111a2d);border:1px solid #354766;border-radius:20px;padding:24px;margin-bottom:20px;box-shadow:0 10px 30px #0005}
+.app-head{display:flex;align-items:center;gap:17px;margin-bottom:14px}
+.appicon{width:76px;height:76px;object-fit:cover;border-radius:17px;box-shadow:0 5px 16px #0005;flex-shrink:0}
+.card h3{margin:5px 0 8px;font-size:22px}
+.status{color:#85b5ff;font-size:12px;font-weight:bold;letter-spacing:.4px}
+.card p{color:#b8c5d9;line-height:1.6;font-size:14px}
+.version{color:#8598b8;font-size:12px;margin:12px 0 18px}
+.download-button{border-radius:11px;padding:14px 21px;background:linear-gradient(135deg,#6598ff,#4164ce);color:white;font-weight:bold;font-size:14px;text-decoration:none;display:inline-block}
+.download-button:hover{filter:brightness(1.13)}
+.preview{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;object-position:center;background:#101a2d;border:1px solid #354766;border-radius:14px;margin:20px 0 0}
+.note{font-size:12px;color:#8598b8;margin-top:12px}
+footer{text-align:center;padding:30px 15px;color:#8593aa;border-top:1px solid #27344b;font-size:12px}
+footer strong{color:#c9d6ec}
+@media(max-width:520px){.card{padding:18px}.appicon{width:64px;height:64px}.hero{padding-top:45px}}
 </style>
 </head>
-
 <body>
-
 <header>
-<div class="logo">
-<span style="color:#FF595E">B</span><span style="color:#FFCA3A">a</span><span style="color:#8AC926">X</span>
-<span style="color:#1982C4">&</span>
-<span style="color:#FF595E">L</span><span style="color:#FFCA3A">a</span><span style="color:#8AC926">l</span><span style="color:#1982C4">a</span>
-</div>
-<p>APPS · DIGITAL WORLD</p>
+  <div class="brand">
+    <span class="b">B</span><span class="a">a</span><span class="x">X</span>
+    <span class="amp">&amp;</span>
+    <span class="l1">L</span><span class="a2">a</span><span class="l2">L</span><span class="a3">a</span>
+  </div>
+  <p class="header-sub">Created by BaX &amp; LaLa</p>
 </header>
 
 <section class="hero">
-<div class="tag">VÍTEJTE V NAŠEM SVĚTĚ</div>
-
-<h1>Objevuj. <span>Stahuj.</span> Používej.</h1>
-
-<p>
-Originální aplikace a nápady.<br>
-Digitální svět BaX & LaLa.
-</p>
+  <div class="tag">VÍTEJTE V NAŠEM SVĚTĚ</div>
+  <h1>Programy <span>zdarma</span> a bez reklam</h1>
+  <p>Užitečné aplikace a nápady pro každý den.<br>Jednoduše, přehledně a bez zbytečných reklam.</p>
 </section>
 
 <main>
-
-<h2>Naše aplikace</h2>
-
-<!-- APLIKACE POČASÍ -->
-
-<div class="card">
-
-<div class="appicon">🌤️</div>
-
-<h3>Počasí BaX & LaLa</h3>
-
-<div class="status">● DOSTUPNÉ KE STAŽENÍ</div>
-
-<p>
-Měj aktuální počasí vždy po ruce.
-Stáhni si naši aplikaci Počasí BaX & LaLa
-do svého Android telefonu.
-</p>
-
-<div class="version">
-Verze 1.5.6 · Android · APK
-</div>
-
-<a
-class="download-button"
-href="PocasiBaXaLaLa1.15.apk"
-download="PocasiBaXaLaLa1.15.apk"
-⬇ STÁHNOUT APK
-</a>
-
-</div>
-
-<!-- DALŠÍ PROJEKTY -->
-
-<div class="card">
-
-<div class="appicon">🚀</div>
-
-<h3>Další projekty</h3>
-
-<div class="status">● VE VÝVOJI</div>
-
-<p>
-Nové nápady, užitečné nástroje a aplikace.
-Všechno na jednom místě.
-</p>
-
-<button disabled>Již brzy</button>
-
-</div>
-
+  <h2>Naše aplikace</h2>
+  <article class="card">
+    <div class="app-head">
+      <img class="appicon" src="media/weather-icon.png" alt="Ikona aplikace Počasí BaX &amp; LaLa">
+      <div>
+        <h3>Počasí BaX &amp; LaLa</h3>
+        <div class="status">● KE STAŽENÍ · ANDROID</div>
+      </div>
+    </div>
+    <p>Měj počasí vždy po ruce. Přehledná předpověď a informace o počasí v aplikaci BaX &amp; LaLa.</p>
+    <div class="version">Android · APK · verze 1.15</div>
+    <a class="download-button" href="PocasiBaXaLaLa1.15.apk" download>⬇ STÁHNOUT APK</a>
+    <p class="note">Stažený APK soubor nainstaluj do svého Android telefonu. Telefon může požádat o povolení instalace z tohoto zdroje.</p>
+    <img class="preview" src="media/weather-preview.png" alt="Ukázka aplikace Počasí BaX &amp; LaLa">
+  </article>
 </main>
 
 <footer>
-
-<strong>BaX & LaLa Apps</strong><br><br>
-
-Tvořeno s nápadem a nadšením.<br>
-
-© 2026 BaX & LaLa
-
+  <strong>Created by BaX &amp; LaLa</strong><br><br>
+  Programy zdarma a bez reklam.<br>
+  © 2026 BaX &amp; LaLa
 </footer>
-
 </body>
 </html>
